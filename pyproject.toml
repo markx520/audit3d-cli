@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit3d-cli"
+version = "0.1.0"
+description = "Unified 3D visual audit CLI combining red-white coverage overlay, 2x2 ruler grid, and 12%-crop watermark verification."
+readme = "README_EN.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "pics (dy: pics)" }]
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python-headless>=4.8",
+    "Pillow>=10.0",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://github.com/markx520/audit3d-cli"
+Repository = "https://github.com/markx520/audit3d-cli"
+Issues = "https://github.com/markx520/audit3d-cli/issues"
+
+[project.scripts]
+audit3d = "audit3d_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
